@@ -1,0 +1,221 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ffe7c2;
+    font-family:Arial;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#3e3038;
+    padding:20px 50px;
+
+    display:grid;
+    grid-template-columns:200px 1fr 400px 100px;
+
+    align-items:center;
+}
+
+.logo{
+    color:#ffe7c2;
+}
+
+.logo h1{
+    font-size:60px;
+}
+
+.pesquisa{
+    display:flex;
+    justify-content:center;
+}
+
+.pesquisa input{
+    width:350px;
+    padding:12px;
+
+    border:none;
+    border-radius:20px;
+
+    transition:0.3s;
+}
+
+.pesquisa input:hover{
+    transform:scale(1.05);
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    color:#ffe7c2;
+    text-decoration:none;
+}
+
+.icons{
+    color:#ffe7c2;
+    font-size:25px;
+
+    display:flex;
+    gap:20px;
+}
+
+/* HERO */
+
+.hero{
+    padding:50px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+}
+
+.texto{
+    position:relative;
+}
+
+.texto::after{
+    content:"";
+
+    position:absolute;
+
+    right:100px;
+    top:0;
+
+    width:1px;
+    height:150px;
+
+    background:#777;
+}
+
+.texto h2{
+    font-size:30px;
+}
+
+.texto h1{
+    font-size:60px;
+}
+
+.banner{
+    display:flex;
+    justify-content:center;
+}
+
+.banner img{
+    width:500px;
+
+    border-radius:60px;
+}
+
+
+
+.back{
+    background:#3e3038;
+
+    color:#ffe7c2;
+
+    padding:50px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+
+.tenis{
+    background:#3e3038;
+
+    padding:50px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:100px;
+}
+
+.card{
+    background:#4d4348;
+
+    color:white;
+
+    padding:20px;
+
+    text-align:center;
+
+    border:1px solid white;
+}
+
+.card img{
+    width:200px;
+}
+
+
+
+.colecao{
+    background:#3e3038;
+
+    color:white;
+
+    padding:50px;
+}
+
+.produto{
+    width:250px;
+
+    padding:20px;
+
+    border:1px solid white;
+}
+
+.produto img{
+    width:100%;
+}
+
+
+
+.contato{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+}
+
+.social{
+    background:#ffe7c2;
+
+    padding:50px;
+}
+
+.login{
+    background:white;
+
+    padding:50px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.login input{
+    padding:12px;
+}
+
+.login button{
+    background:#3e3038;
+
+    color:white;
+
+    border:none;
+
+    border-radius:20px;
+
+    padding:12px;
+}
